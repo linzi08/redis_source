@@ -1,0 +1,3 @@
+/Users/lin/free_code/annotated_redis_source-unstable/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/Users/lin/free_code/annotated_redis_source-unstable/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/lin/free_code/annotated_redis_source-unstable/cmake-build-debug/CMakeFiles/annotated_redis_source-unstable.dir
